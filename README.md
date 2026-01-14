@@ -3,13 +3,12 @@
 **量子幻海Quantum Flux Sea** 🛸  
 浩瀚数据引擎 · 问界AI定制 · 创未来系统开发
 
-[公司官网](https://www.hory-ai.com) | [技术支持](https://horysk.com)
+[公司官网](https://gw.hory-ai.com) | [技术支持](https://i.hory-ai.com)
 
 ---
 
 ## 目录
 - [公司简介](#公司简介)
-- [发展历程](#发展历程)
 - [团队介绍](#团队介绍)
 - [企业文化](#企业文化)
 - [联系方式](#联系方式)
@@ -27,20 +26,7 @@
 
 ---
 
-## 发展历程
-![发展里程碑](../images/history.jpg)
 
-- **2015年** - 量子幻海成立，专注于企业管理系统开发
-- **2016年** - 扩展业务范围，开始提供技术咨询服务
-- **2017年** - 获得高新技术企业认证
-- **2018年** - 进军云计算和大数据领域
-- **2019年** - 完成A轮融资，加速产品研发
-- **2020年** - 推出自主研发的云平台产品
-- **2021年** - 业务拓展至全国，设立多家分公司
-- **2022年** - 荣获"优秀软件供应商"称号
-- **2023年** - 启动国际化战略，进军海外市场
-
----
 
 ## 团队介绍
 ![专业团队](../images/team.jpg)
@@ -102,8 +88,8 @@
 <div align="center">
   <p>© 2023 量子幻海 版权所有 | 让科技创造无限可能</p>
   <p>
-    <a href="https://www.hory-ai.com">官网</a> • 
-    <a href="https://github.com/hory-ai">GitHub</a> • 
-    <a href="https://gitee.com/hory-ai">码云</a>
+    <a href="https://gw.hory-ai.com">官网</a> • 
+    <!-- <a href="https://github.com/hory-ai">GitHub</a> •  -->
+    <!-- <a href="https://gitee.com/hory-ai">码云</a> -->
   </p>
 </div>
